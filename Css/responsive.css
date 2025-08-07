@@ -1,0 +1,480 @@
+/* Media Query Start */
+@media screen and (max-width: 1600px) {
+  section {
+    padding-right: 50px !important;
+    padding-left: 50px !important;
+  }
+  .col-height-3 .square-dot-experence {
+    height: 940px;
+  }
+  .Certificate-section {
+    height: 60vh;
+  }
+  .Certificate-inner-section {
+    height: 60vh;
+  }
+  .Interest-section-main {
+    height: 100vh;
+  }
+  .Interest-section {
+    height: 100vh;
+  }
+  .logo h2 {
+    font-size: 30px;
+    line-height: 35px;
+  }
+  .nav-item > a {
+    font-size: 15px;
+  }
+  .btn-class {
+    padding: 12px 40px;
+    font-size: 15px;
+  }
+}
+
+@media screen and (max-width: 1445px) {
+  .col-height-1 .square-dot-experence {
+    height: 840px;
+  }
+  .col-height-2 .square-dot-experence {
+    height: 940px;
+  }
+  .col-height-3 .square-dot-experence {
+    height: 1000px;
+  }
+}
+
+@media screen and (max-width: 1366px) {
+  section {
+    padding-left: 50px !important;
+    padding-right: 50px !important;
+  }
+  .education-section {
+    padding: 0px 0px 0px 50px !important;
+  }
+  .Certificate-inner-section {
+    height: 50vh;
+    align-items: center;
+  }
+  .Certificate-section {
+    height: 50vh;
+  }
+  .Interest-section-main {
+    height: 80vh;
+  }
+  .Certificate-inner-bg-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+  }
+  h2 {
+    font-size: 34px;
+    line-height: 42px;
+  }
+  .logo h2 {
+    font-size: 30px;
+    line-height: 38px;
+  }
+  .home-inner-section h1 {
+    font-size: 80px;
+    line-height: 100px;
+  }
+  .home-inner-section h4 {
+    font-size: 25px;
+    line-height: 30px;
+    margin-bottom: 20px;
+  }
+  .btn-class {
+    padding: 12px 30px;
+    font-size: 18px;
+  }
+  .nav-item > a {
+    font-size: 15px;
+  }
+  .logo h5 {
+    font-size: 20px;
+  }
+  .about-inner-section {
+    gap: 0px;
+  }
+  .about-col h3 {
+    font-size: 34px;
+    line-height: 42px;
+  }
+  .about-col p {
+    font-size: 14px;
+  }
+  .experence-section {
+    padding: 60px 30px;
+  }
+  .square-dot-experence h5 {
+    font-size: 15px;
+    line-height: 14px;
+  }
+  .square-dot-inner li {
+    font-size: 14px;
+    line-height: 20px;
+    margin-top: 18px;
+  }
+  .col-height-1 .square-dot-experence {
+    height: 700px;
+  }
+  .square-dot-experence h4 {
+    font-size: 18px;
+    line-height: 26px;
+  }
+  .experence-inner-section h2 {
+    font-size: 34px;
+    line-height: 42px;
+  }
+  .col-height-2 .square-dot-experence {
+    height: 780px;
+  }
+  .col-height-3 .square-dot-experence {
+    height: 820px;
+  }
+  .square-dot-experence h6 {
+    font-size: 16px;
+    line-height: 23px;
+  }
+  .education-inner-section h2 {
+    font-size: 34px;
+    line-height: 42px;
+    margin-bottom: 50px;
+  }
+  .squre-line span {
+    font-size: 15px;
+    line-height: 14px;
+  }
+  .squre-line h4 {
+    font-size: 18px;
+    line-height: 26px;
+  }
+  .squre-line h6 {
+    font-size: 16px;
+    line-height: 24px;
+  }
+  .list-one {
+    height: 130px !important;
+  }
+  .Certificate-section {
+    padding: 0px 30px;
+  }
+  .Certificate-inner-section h2 {
+    margin-bottom: 50px;
+    font-size: 34px;
+    line-height: 42px;
+  }
+  .squre-line li {
+    height: 80px;
+  }
+  .Interest-section-main {
+    padding: 0px 30px;
+  }
+  .Interest-section h2 {
+    margin-bottom: 30px;
+    font-size: 34px;
+    line-height: 42px;
+  }
+  .interest-col h4 {
+    font-size: 18px;
+    line-height: 26px;
+    margin: 0px;
+  }
+  .interest-col p {
+    font-size: 14px;
+    line-height: 22px;
+  }
+  .contect-section {
+    padding: 0 30px;
+  }
+  .contect-heading h2 {
+    font-size: 34px;
+    line-height: 42px;
+    margin-bottom: 50px;
+  }
+  .inner-contect-info p {
+    font-size: 18px;
+    line-height: 25px;
+  }
+}
+
+@media screen and (max-width: 1280px) {
+  .home-inner-section h1 {
+    font-size: 70px;
+    line-height: 80px;
+  }
+  .logo h2 {
+    font-size: 25px;
+    line-height: 32px;
+  }
+  .home-inner-section h4 {
+    font-size: 22px;
+    line-height: 24px;
+  }
+  .square-dot-inner li {
+    line-height: 18px;
+    margin-top: 12px;
+  }
+  .square-dot-experence h6 {
+    font-size: 14px;
+    line-height: 18px;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .about-section {
+    height: unset !important;
+  }
+  section {
+    padding-left: 30px !important;
+    padding-right: 30px !important;
+  }
+  .education-section {
+    padding: 0px 0px 0px 30px !important;
+  }
+  .home-inner-section h1 {
+    font-size: 50px;
+    line-height: 60px;
+  }
+  .home-inner-section h4 {
+    font-size: 18px;
+    line-height: 22px;
+  }
+  .btn-class {
+    padding: 10px 25px;
+    font-size: 14px;
+  }
+  .nav-item > a {
+    font-size: 12px;
+  }
+  .logo h2 {
+    font-size: 20px;
+    line-height: 30px;
+  }
+  .logo h5 {
+    font-size: 15px;
+    line-height: 18px;
+  }
+  .experence-col {
+    width: 100%;
+  }
+  .mobile-col-1 .square-dot-experence {
+    height: 380px;
+  }
+  .mobile-col-2 .square-dot-experence {
+    height: 480px;
+  }
+  .mobile-col-3 .square-dot-experence {
+    height: 450px;
+  }
+  .mobile-col-4 .square-dot-experence {
+    height: 500px;
+  }
+  .mobile-col-5 .square-dot-experence {
+    height: 550px;
+  }
+  .mobile-col-6 .square-dot-experence {
+    height: 480px;
+  }
+  .mobile-col-7 .square-dot-experence {
+    height: 800px;
+  }
+  .interest-main {
+    flex-wrap: wrap;
+  }
+  .interest-col {
+    flex-basis: 100%;
+  }
+  .Certificate-inner-bg-section {
+    height: unset;
+  }
+  .Interest-section {
+    height: unset;
+  }
+  .Interest-section-main {
+    height: unset;
+    padding: 50px 30px;
+  }
+  .content-inner-box {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 50px;
+  }
+  .inner-contect-info {
+    width: 45%;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  section {
+    padding-left: 10px !important;
+    padding-right: 10px !important;
+    padding-top: 30px !important;
+    padding-bottom: 30px !important;
+  }
+  .about-inner-section {
+    flex-wrap: wrap;
+  }
+  .about-col {
+    width: 100%;
+  }
+  .about-col img {
+    width: 50%;
+  }
+  .mobile-col-1 .square-dot-experence {
+    height: 430px;
+  }
+  .mobile-col-2 .square-dot-experence {
+    height: 540px;
+  }
+  .mobile-col-3 .square-dot-experence {
+    height: 560px;
+  }
+  .mobile-col-4 .square-dot-experence {
+    height: 610px;
+  }
+  .mobile-col-5 .square-dot-experence {
+    height: 650px;
+  }
+  .mobile-col-6 .square-dot-experence {
+    height: 530px;
+  }
+  .mobile-col-7 .square-dot-experence {
+    height: 930px;
+  }
+  .square-dot-experence h6 {
+    font-size: 12px;
+    line-height: 16px;
+  }
+  h2 {
+    font-size: 26px !important;
+    line-height: 32px !important;
+  }
+  .inner-contect-info p {
+    font-size: 14px;
+    line-height: 20px;
+  }
+  .logo h2 {
+    font-size: 16px !important;
+    line-height: 24px !important;
+  }
+  .nav-item > a {
+    padding: 8px 10px;
+  }
+  .btn-class {
+    padding: 8px 20px;
+    font-size: 12px;
+  }
+}
+
+@media screen and (max-width: 575px) {
+  .education-section {
+    padding: 30px 0px 30px 20px !important;
+  }
+  .header-section {
+    display: block;
+  }
+  .contect-section {
+    padding: 80px 30px 0;
+  }
+  .Certificate-section {
+    height: 55vh;
+    padding: 30px 30px;
+  }
+
+  .experence-col-main {
+    margin-top: 20px;
+  }
+  .experence-section {
+    padding: 30px 30px;
+  }
+  .nav-bar-mobile {
+    margin-top: 20px;
+  }
+  .about-col p {
+    font-size: 12px;
+  }
+  .nav-bar-mobile li:hover {
+    background-color: #212529;
+    color: #fff;
+  }
+  .sidebar {
+    display: none;
+  }
+  .content {
+    width: 100%;
+  }
+  .mobile-col-1 .square-dot-experence {
+    height: 600px;
+  }
+  .mobile-col-2 .square-dot-experence {
+    height: 780px;
+  }
+  .mobile-col-3 .square-dot-experence {
+    height: 780px;
+  }
+  .mobile-col-4 .square-dot-experence {
+    height: 910px;
+  }
+  .mobile-col-5 .square-dot-experence {
+    height: 940px;
+  }
+  .mobile-col-6 .square-dot-experence {
+    height: 770px;
+  }
+  .mobile-col-7 .square-dot-experence {
+    height: 1350px;
+  }
+  h2 {
+    font-size: 20px !important;
+    line-height: 30px !important;
+  }
+  .squre-line h4 {
+    font-size: 16px;
+    line-height: 22px;
+  }
+  .squre-line h6 {
+    font-size: 14px;
+    line-height: 22px;
+  }
+  .education-inner-section {
+    height: unset;
+  }
+  .blue-color-class {
+    height: unset;
+  }
+  .education-section {
+    height: unset;
+  }
+  .inner-contect-info {
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 375px) {
+  .inner-contect-info {
+    width: 100%;
+  }
+  .header-section {
+    display: block;
+  }
+  .experence-section {
+    padding: 30px 10px;
+  }
+  .education-section {
+    padding: 30px 0px 50px 10px;
+  }
+  .Certificate-section {
+    padding: 30px 10px;
+  }
+  .Interest-section-main {
+    height: unset;
+    padding: 30px 10px;
+  }
+  .contect-section {
+    padding: 70px 10px 0;
+  }
+}
+/* Media Query End */
